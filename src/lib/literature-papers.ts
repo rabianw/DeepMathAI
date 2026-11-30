@@ -22,7 +22,7 @@ export interface LiteraturePaper {
   summarySource?: "tldr" | "abstract" | "overview";   // overview: written for this site from the title
 }
 
-export const literatureUpdated = "2026-11-23";
+export const literatureUpdated = "2026-11-30";
 
 export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
  {
@@ -41,7 +41,9 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "topic": "11",
   "added": "2026-11-23",
   "source": "S123019304",
-  "openAccess": true
+  "openAccess": true,
+  "summary": "This paper presents a predefined-time convergent delay-compensating predictor zeroing neural network (DCP-ZNN) with Predefined-Time Convergence for Chaotic System Synchronization with Communication Delay and achieves faster convergence speed and higher synchronization accuracy within a preset time.",
+  "summarySource": "tldr"
  },
  {
   "doi": "10.1016/j.neucom.2026.135096",
@@ -397,6 +399,24 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "summarySource": "tldr"
  },
  {
+  "doi": "10.1016/j.neucom.2026.135769",
+  "title": "Fixed-time proximal neurodynamic algorithm for real-time sparse image reconstruction on FPGA",
+  "authors": [
+   "Hongyu Ma",
+   "Zhi Li",
+   "Jia Liu",
+   "Xingxing Ju"
+  ],
+  "authorCount": 4,
+  "year": 2026,
+  "journal": "Neurocomputing",
+  "quartile": "Q1",
+  "theme": "10",
+  "topic": "13",
+  "added": "2026-11-30",
+  "source": "S45693802"
+ },
+ {
   "doi": "10.1016/j.neunet.2026.109667",
   "title": "Scaled projection neural network for quasi-variational inequalities",
   "authors": [
@@ -658,6 +678,24 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "summarySource": "overview"
  },
  {
+  "doi": "10.1016/j.neucom.2026.135772",
+  "title": "Planning of chilled-water pumps via collaborative neurodynamic optimization",
+  "authors": [
+   "Yi Li",
+   "Meng Xu",
+   "Fei Liu",
+   "Ping Guo"
+  ],
+  "authorCount": 6,
+  "year": 2026,
+  "journal": "Neurocomputing",
+  "quartile": "Q1",
+  "theme": "10",
+  "topic": "15",
+  "added": "2026-11-30",
+  "source": "S45693802"
+ },
+ {
   "doi": "10.1016/j.neucom.2025.130023",
   "title": "A reformulation neurodynamic algorithm for distributed nonconvex optimization",
   "authors": [
@@ -751,6 +789,24 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "source": "S123019304",
   "summary": "A recurrent neural network is proposed for distributed nonconvex optimization subject to globally coupled (in)equality constraints and local bound constraints and a collaborative neurodynamic optimization method is established by utilizing multiple proposed recurrent neural networks and a meta-heuristic rule.",
   "summarySource": "tldr"
+ },
+ {
+  "doi": "10.1016/j.matcom.2026.11.025",
+  "title": "A new efficient modulus-based matrix splitting method for horizontal implicit complementarity problems",
+  "authors": [
+   "Xiao‐Yong Xiao",
+   "Miao Zhang",
+   "Xiaoli Hu",
+   "Zhao-Sheng Xu"
+  ],
+  "authorCount": 5,
+  "year": 2026,
+  "journal": "Mathematics and Computers in Simulation",
+  "quartile": "Q1",
+  "theme": "10",
+  "topic": "16",
+  "added": "2026-11-30",
+  "source": "S32114090"
  },
  {
   "doi": "10.1016/j.cam.2026.118338",
@@ -3360,7 +3416,9 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "theme": "40",
   "topic": "41",
   "added": "2026-11-23",
-  "source": "S8427965"
+  "source": "S8427965",
+  "summary": "Accurate multi-organ segmentation in medical imaging is important for reliable diagnosis planning. However, limited annotated datasets and high variability between imaging modalities pose significant barriers for model deployment.",
+  "summarySource": "abstract"
  },
  {
   "doi": "10.1016/j.bspc.2026.111311",
@@ -3459,6 +3517,25 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "openAccess": true,
   "summary": "A comprehensive review of recent research on GANs and their variants in medical applications, including tasks such as image synthesis, segmentation, classification, detection, denoising, reconstruction, fusion, registration, and prediction, is provided.",
   "summarySource": "tldr"
+ },
+ {
+  "doi": "10.1080/13682199.2026.2755897",
+  "title": "F 2 -DDPM: fast and frequency-aware diffusion models for medical image restoration and translation",
+  "authors": [
+   "Zhihong Wang",
+   "Yongjiang Xue",
+   "Qingzeng Song"
+  ],
+  "authorCount": 3,
+  "year": 2026,
+  "journal": "The Imaging Science Journal",
+  "quartile": "Q2",
+  "theme": "40",
+  "topic": "42",
+  "added": "2026-11-30",
+  "source": "S12054454",
+  "summary": "Denoising diffusion probabilistic models (DDPMs) have shown promise for medical image restoration and translation, but their practical use is limited by expensive iterative sampling and weakened detail recovery under aggressive acceleration.",
+  "summarySource": "abstract"
  },
  {
   "doi": "10.1016/j.image.2026.117532",
@@ -3581,6 +3658,25 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "summarySource": "tldr"
  },
  {
+  "doi": "10.1007/s00371-026-04822-2",
+  "title": "A numerical study of a nonlinear $$\\psi $$-Caputo fractional diffusion model for image denoising",
+  "authors": [
+   "Saliha Ouzelmat",
+   "Mohamed Hannabou",
+   "M’hamed El Omari"
+  ],
+  "authorCount": 3,
+  "year": 2026,
+  "journal": "The Visual Computer",
+  "quartile": "Q2",
+  "theme": "40",
+  "topic": "43",
+  "added": "2026-11-30",
+  "source": "S73060445",
+  "summary": "An edge-aware denoising equation that couples a fractional memory law with a nonlinear diffusion flux depending on the image gradient is investigated as evidence of feasibility and tunable memory behavior rather than as a claim of universal quantitative superiority.",
+  "summarySource": "tldr"
+ },
+ {
   "doi": "10.1016/j.neucom.2026.135282",
   "title": "A paradigm-driven review of diffusion models for image restoration",
   "authors": [
@@ -3656,7 +3752,9 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "theme": "40",
   "topic": "43",
   "added": "2026-11-23",
-  "source": "S198823948"
+  "source": "S198823948",
+  "summary": "This paper proposes a contextual edge-enhanced diffusion model (CedeDiff) that outperforms state-of-the-art LDCT denoising methods in both quantitative metrics and visual quality, with superior noise suppression and detail preservation.",
+  "summarySource": "tldr"
  },
  {
   "doi": "10.1016/j.eswa.2026.134512",
@@ -3828,6 +3926,24 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "source": "S73060445",
   "summary": "Image deblurring is a critical preprocessing step in various high-level vision tasks, including facial recognition, medical imaging, and object detection. Blurred artifacts can arise from multiple factors, such as camera shakes and fast-moving objects.",
   "summarySource": "abstract"
+ },
+ {
+  "doi": "10.1016/j.bspc.2026.111943",
+  "title": "2.5D-RCENet for quantification-aware low-dose mouse PET image enhancement",
+  "authors": [
+   "Xianqiang Huang",
+   "Bo Li",
+   "Yanyan Du",
+   "Ziyan Fan"
+  ],
+  "authorCount": 4,
+  "year": 2026,
+  "journal": "Biomedical Signal Processing and Control",
+  "quartile": "Q1",
+  "theme": "40",
+  "topic": "44",
+  "added": "2026-11-30",
+  "source": "S8427965"
  },
  {
   "doi": "10.1016/j.cam.2026.117991",
