@@ -22,7 +22,7 @@ export interface LiteraturePaper {
   summarySource?: "tldr" | "abstract" | "overview";   // overview: written for this site from the title
 }
 
-export const literatureUpdated = "2026-11-30";
+export const literatureUpdated = "2026-12-07";
 
 export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
  {
@@ -528,6 +528,22 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "summarySource": "tldr"
  },
  {
+  "doi": "10.1016/j.chaos.2026.119593",
+  "title": "Distributed prescribed-time resilient backstepping control of cyber-physical microgrids via cognitive dual-brain compensation and neurodynamic synaptic plasticity",
+  "authors": [
+   "Jinglu Liu",
+   "Ruobing Wang"
+  ],
+  "authorCount": 2,
+  "year": 2026,
+  "journal": "Chaos Solitons & Fractals",
+  "quartile": "Q1",
+  "theme": "10",
+  "topic": "14",
+  "added": "2026-12-07",
+  "source": "S70718007"
+ },
+ {
   "doi": "10.1016/j.cam.2026.118243",
   "title": "Predefined-time zeroing neural network for solving the Yang-Baxter-like matrix equation",
   "authors": [
@@ -824,6 +840,41 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "topic": "16",
   "added": "2026-11-23",
   "source": "S165473669"
+ },
+ {
+  "doi": "10.1007/s12190-026-02926-5",
+  "title": "An exact relaxation for sparse solutions to the generalized order tensor complementarity problem",
+  "authors": [
+   "Guangxuan Lin",
+   "Shouqiang Du"
+  ],
+  "authorCount": 2,
+  "year": 2026,
+  "journal": "Journal of Applied Mathematics and Computing",
+  "quartile": "Q2",
+  "theme": "10",
+  "topic": "16",
+  "added": "2026-12-07",
+  "source": "S199913245",
+  "summary": "This paper shows that the sparse optimization problem of finding a sparse solution to the generalized order tensor complementarity problem can be solved by a linear objective function minimization problem with only equality constraints and nonnegative variables under several special tensor classes.",
+  "summarySource": "tldr"
+ },
+ {
+  "doi": "10.1007/s10957-026-03166-0",
+  "title": "Copositive-Type Tensor Tuples and Generalized Polynomial Complementarity Problems",
+  "authors": [
+   "Guo-ji Tang",
+   "Hai-dan Wei",
+   "Xue-liu Li"
+  ],
+  "authorCount": 3,
+  "year": 2026,
+  "journal": "Journal of Optimization Theory and Applications",
+  "quartile": "Q1",
+  "theme": "10",
+  "topic": "16",
+  "added": "2026-12-07",
+  "source": "S52430896"
  },
  {
   "doi": "10.1016/j.cam.2026.118177",
@@ -2306,6 +2357,23 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "summarySource": "abstract"
  },
  {
+  "doi": "10.1016/j.eswa.2026.135218",
+  "title": "A novel robust quadratic ν-twin support vector machine for multi-class classification with applications",
+  "authors": [
+   "Yanhe Jia",
+   "Luxin Liang",
+   "Yaoyao Zhou"
+  ],
+  "authorCount": 3,
+  "year": 2026,
+  "journal": "Expert Systems with Applications",
+  "quartile": "Q1",
+  "theme": "30",
+  "topic": "31",
+  "added": "2026-12-07",
+  "source": "S13144211"
+ },
+ {
   "doi": "10.1007/s12597-026-01127-9",
   "title": "Functional data classification using twin support vector machines",
   "authors": [
@@ -2341,6 +2409,24 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "openAccess": true,
   "summary": "A novel approach to tackle binary classification tasks with imbalanced classes by leveraging Universum points to support the minority class within quadratic twin support vector machine models, demonstrating superior performance compared to conventional classifiers and existing methods for imbalanced classification.",
   "summarySource": "tldr"
+ },
+ {
+  "doi": "10.1016/j.asoc.2026.117026",
+  "title": "Robust double-sided projection twin support vector machine for noisy classification",
+  "authors": [
+   "Wei-Jie Chen",
+   "Bo-Yi Li",
+   "Yuangang Pan",
+   "Yafen Ye"
+  ],
+  "authorCount": 4,
+  "year": 2026,
+  "journal": "Applied Soft Computing",
+  "quartile": "Q1",
+  "theme": "30",
+  "topic": "31",
+  "added": "2026-12-07",
+  "source": "S140556538"
  },
  {
   "doi": "10.1016/j.neunet.2025.107974",
@@ -2639,6 +2725,24 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "source": "S158016561",
   "summary": "This paper proposes a novel twin random vector functional link regression (TRVFLR) model for efficiently addressing regression tasks. TRVFLR extends the classical RVFL framework by incorporating two nonparallel regression functions.",
   "summarySource": "abstract"
+ },
+ {
+  "doi": "10.1016/j.asoc.2026.116950",
+  "title": "Affinity-based fuzzy random vector functional link network for class imbalance and noisy dataset",
+  "authors": [
+   "Chittabarni Sarkar",
+   "Deepak Gupta",
+   "Rajat Subhra Goswami",
+   "Jyoti Maurya"
+  ],
+  "authorCount": 4,
+  "year": 2026,
+  "journal": "Applied Soft Computing",
+  "quartile": "Q1",
+  "theme": "30",
+  "topic": "33",
+  "added": "2026-12-07",
+  "source": "S140556538"
  },
  {
   "doi": "10.1016/j.compeleceng.2025.110923",
@@ -4004,6 +4108,27 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "source": "S2737569433",
   "openAccess": true,
   "summary": "The DDWAN model improved image quality and quantitative consistency of simulated ultra-low-dose multi-tracer PET/MR images compared with full-dose references acquired under the same protocol, which support technical feasibility in Alzheimer’s disease (AD).",
+  "summarySource": "tldr"
+ },
+ {
+  "doi": "10.1186/s40658-026-00978-x",
+  "title": "Intra-individual comparison of digital PET/CT systems with different time-of-flight (TOF) performance using clinical and EARL-compliant reconstructions",
+  "authors": [
+   "Junjie Yang",
+   "Siwei Liu",
+   "Bing Wu",
+   "Haojun Yu"
+  ],
+  "authorCount": 9,
+  "year": 2026,
+  "journal": "EJNMMI Physics",
+  "quartile": "Q1",
+  "theme": "40",
+  "topic": "44",
+  "added": "2026-12-07",
+  "source": "S2737569433",
+  "openAccess": true,
+  "summary": "In both CLIN and EARL reconstructions, HP-TOF PET/CT yielded significantly better overall image quality and lesion conspicuity, as well as lower image noise, than SP-TOF PET/CT, and EARL-compliant reconstructions may support inter-scanner comparisons and multicenter studies.",
   "summarySource": "tldr"
  },
  {
