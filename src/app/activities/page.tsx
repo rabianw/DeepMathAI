@@ -1,10 +1,83 @@
 "use client";
 
 import { useState } from "react";
-import { Calendar, MapPin, Users, X, ChevronLeft, ChevronRight, Play } from "lucide-react";
+import { Calendar, MapPin, Users, X, ChevronLeft, ChevronRight, ChevronDown, Clock, Play } from "lucide-react";
 import { getImageUrl } from "../../lib/cloudinary";
 
+const MPMI_DIR = "/images/seminars/math-physics-medical-imaging-2026";
+
 const activities = [
+  {
+    id: "act-math-physics-medical-imaging-2026",
+    title: "Academic Seminar & Workshop: Matrix Theory and Quantum Coding · The Role of Mathematics and Physics in Medical Imaging",
+    date: "December 18 - 20, 2026",
+    location: "Room SC2-112, Department of Mathematics, Faculty of Science, Naresuan University",
+    description:
+      "The DeepMathAI Research Group hosts a three-day academic seminar and workshop at the Department of Mathematics, Faculty of Science, Naresuan University. On 18 December, after opening remarks by Prof. Dr. Rabian Wangkeeree, Prof. Dr. Kijti Rodtes gives a seminar on 'Matrix Theory and Quantum Coding'. On 19 - 20 December, Mr. Thitiphat Klinsuwan leads the second workshop, 'The Role of Mathematics and Physics in Medical Imaging': a hands-on course that follows a medical image from how it is formed, through enhancement, detection and segmentation, and correction beyond image space, to medical image data, image registration, and brain MRI segmentation and quantification, showing how mathematical and physical models underpin modern AI for healthcare.",
+    type: "Workshop",
+    upcoming: true,
+    speakers: [
+      {
+        name: "Prof. Dr. Kijti Rodtes",
+        session: "Seminar · December 18 · Matrix Theory and Quantum Coding",
+        affiliation: "Department of Mathematics, Faculty of Science, Naresuan University",
+        photo: `${MPMI_DIR}/kijti-rodtes.jpg`,
+        bio: "",
+      },
+      {
+        name: "Mr. Thitiphat Klinsuwan",
+        session: "Workshop · December 19 - 20 · The Role of Mathematics and Physics in Medical Imaging",
+        affiliation: "Research Assistant, Naresuan University",
+        photo: `${MPMI_DIR}/thitiphat-klinsuwan.jpg`,
+        bio: "Thitiphat Klinsuwan received the B.Sc. degree in Mathematics from Naresuan University, Thailand, and the Erasmus Mundus Joint Master's Degree in Medical Imaging and Applications (MAIA). He is currently a Research Assistant with Naresuan University, where he conducts research in medical image analysis and artificial intelligence for healthcare, including retinal image analysis for ophthalmic disease screening.",
+      },
+    ],
+    program: [
+      {
+        day: "Friday, December 18",
+        title: "Seminar: Matrix Theory and Quantum Coding",
+        speaker: "Prof. Dr. Kijti Rodtes",
+        items: [
+          { time: "11:00–11:30", label: "Registration", minor: true },
+          { time: "11:30–12:00", label: "Opening remarks by Prof. Dr. Rabian Wangkeeree, DeepMathAI Project Leader" },
+          { time: "12:00–13:00", label: "Lunch", minor: true },
+          { time: "13:00–14:30", label: "Matrix Theory and Quantum Coding (Part I)" },
+          { time: "14:30–15:00", label: "Coffee break", minor: true },
+          { time: "15:00–16:30", label: "Matrix Theory and Quantum Coding (Part II)" },
+        ],
+      },
+      {
+        day: "Saturday, December 19",
+        title: "Workshop: The Role of Mathematics and Physics in Medical Imaging",
+        speaker: "Mr. Thitiphat Klinsuwan",
+        items: [
+          { time: "08:30–09:00", label: "Registration", minor: true },
+          { time: "09:00–10:30", label: "How Medical Images Are Formed" },
+          { time: "10:30–10:45", label: "Coffee break", minor: true },
+          { time: "10:45–12:15", label: "Enhancement in Image Space" },
+          { time: "12:15–13:00", label: "Lunch", minor: true },
+          { time: "13:00–14:30", label: "Detection and Segmentation" },
+          { time: "14:30–14:45", label: "Coffee break", minor: true },
+          { time: "14:45–16:15", label: "Correction Beyond Image Space" },
+        ],
+      },
+      {
+        day: "Sunday, December 20",
+        title: "Workshop: The Role of Mathematics and Physics in Medical Imaging",
+        speaker: "Mr. Thitiphat Klinsuwan",
+        items: [
+          { time: "09:00–10:30", label: "Medical Image Data" },
+          { time: "10:30–10:45", label: "Coffee break", minor: true },
+          { time: "10:45–12:15", label: "Image Registration" },
+          { time: "12:15–13:00", label: "Lunch", minor: true },
+          { time: "13:00–14:30", label: "Brain MRI Segmentation and Quantification" },
+          { time: "14:30–14:45", label: "Coffee break", minor: true },
+          { time: "14:45–16:15", label: "Closing Session" },
+        ],
+      },
+    ],
+    images: [] as string[],
+  },
   {
     id: "act-ai-expo-thailand-2026",
     title: "AI Expo Thailand 2026 — มหกรรมรวมพลคน AI",
@@ -361,6 +434,71 @@ export default function ActivitiesPage() {
                       </div>
                     )}
                   </div>
+
+                  {/* Speakers — photo + bio cards */}
+                  {"speakers" in activity && activity.speakers && (
+                    <div className="border-t border-white/[0.06] p-6 lg:p-8">
+                      <h4 className="flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-blue-400 mb-4">
+                        <Users size={14} />
+                        Speakers
+                      </h4>
+                      <div className="grid grid-cols-1 md:grid-cols-2 items-start gap-4">
+                        {activity.speakers.map((s) => (
+                          <div
+                            key={s.name}
+                            className="flex gap-4 rounded-xl bg-white/[0.02] border border-white/[0.06] p-4"
+                          >
+                            <img
+                              src={s.photo}
+                              alt={s.name}
+                              className="w-24 h-24 shrink-0 rounded-xl object-cover object-top bg-white"
+                            />
+                            <div className="min-w-0">
+                              <p className="text-xs font-semibold text-blue-400 mb-1 leading-snug">{s.session}</p>
+                              <p className="font-bold text-white leading-snug">{s.name}</p>
+                              <p className="text-sm text-gray-500 mb-2">{s.affiliation}</p>
+                              {s.bio && <p className="text-sm text-gray-400 leading-relaxed">{s.bio}</p>}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  )}
+
+                  {/* Program — day-by-day schedule, open by default while upcoming */}
+                  {"program" in activity && activity.program && (
+                    <details
+                      open={"upcoming" in activity && !!activity.upcoming}
+                      className="group/program border-t border-white/[0.06]"
+                    >
+                      <summary className="flex cursor-pointer list-none items-center justify-between px-6 py-5 lg:px-8 text-sm font-semibold uppercase tracking-widest text-blue-400 hover:text-blue-300 [&::-webkit-details-marker]:hidden">
+                        <span className="flex items-center gap-2">
+                          <Clock size={14} />
+                          Program
+                        </span>
+                        <ChevronDown size={18} className="transition-transform group-open/program:rotate-180" />
+                      </summary>
+                      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 px-6 pb-6 lg:px-8 lg:pb-8">
+                        {activity.program.map((day) => (
+                          <div key={day.day} className="rounded-xl bg-white/[0.02] border border-white/[0.06] p-4">
+                            <p className="font-bold text-white">{day.day}</p>
+                            <p className="text-sm text-gray-400 leading-snug">{day.title}</p>
+                            <p className="text-xs text-blue-400 mt-1 mb-3">{day.speaker}</p>
+                            <ul className="space-y-2 text-sm">
+                              {day.items.map((item) => (
+                                <li key={item.time} className="flex gap-3">
+                                  <span className="w-[5.75rem] shrink-0 tabular-nums text-gray-500">{item.time}</span>
+                                  <span className={"minor" in item && item.minor ? "text-gray-500" : "text-gray-300"}>
+                                    {item.label}
+                                  </span>
+                                </li>
+                              ))}
+                            </ul>
+                          </div>
+                        ))}
+                      </div>
+                    </details>
+                  )}
 
                   {/* Photo Gallery — below 2-col grid */}
                   {activity.images.length > 0 && (
