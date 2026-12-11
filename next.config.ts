@@ -1,11 +1,11 @@
 import type { NextConfig } from "next";
 
-// Short registration links printed (as QR codes) on the workshop posters. Point each at its
-// Google Form; until a form exists the link falls back to the workshop's card on /activities.
-// Redirects are temporary (307) so a destination can change without reprinting the posters.
+// Short registration links printed (as QR codes) on the workshop posters, each pointing at its
+// Google Form (owned by rabianw@nu.ac.th). Redirects are temporary (307) so a destination can
+// change without reprinting the posters.
 const registrationLinks: Record<string, string> = {
-  "matrix-quantum": "/activities#act-workshop-matrix-quantum-coding-2026",
-  "medical-imaging": "/activities#act-workshop-medical-imaging-2026",
+  "matrix-quantum": "https://forms.gle/aSeKMYcQtfWNsmJM7", // Workshop 01: Matrix Theory and Quantum Coding
+  "medical-imaging": "https://forms.gle/bsqDgtEtHASkpGdJ7", // Workshop 02: Mathematics and Physics in Medical Imaging
 };
 
 const nextConfig: NextConfig = {
