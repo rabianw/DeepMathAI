@@ -1,54 +1,72 @@
 "use client";
 
 import { useState } from "react";
-import { Calendar, MapPin, Users, X, ChevronLeft, ChevronRight, ChevronDown, Clock, Play } from "lucide-react";
+import { Calendar, MapPin, Users, X, ChevronLeft, ChevronRight, ChevronDown, Clock, Play, ClipboardPen } from "lucide-react";
 import { getImageUrl } from "../../lib/cloudinary";
 
-const MPMI_DIR = "/images/seminars/math-physics-medical-imaging-2026";
+const WS_DIR = "/images/seminars/workshops-dec-2026";
 
 const activities = [
   {
-    id: "act-math-physics-medical-imaging-2026",
-    title: "Academic Seminar & Workshop: Matrix Theory and Quantum Coding · The Role of Mathematics and Physics in Medical Imaging",
-    date: "December 18 - 20, 2026",
+    id: "act-workshop-matrix-quantum-coding-2026",
+    title: "Workshop 01: Matrix Theory and Quantum Coding",
+    date: "December 18, 2026",
     location: "Room SC2-112, Department of Mathematics, Faculty of Science, Naresuan University",
     description:
-      "The DeepMathAI Research Group hosts a three-day academic seminar and workshop at the Department of Mathematics, Faculty of Science, Naresuan University. On 18 December, after opening remarks by Prof. Dr. Rabian Wangkeeree, Prof. Dr. Kijti Rodtes gives a seminar on 'Matrix Theory and Quantum Coding'. On 19 - 20 December, Mr. Thitiphat Klinsuwan leads the second workshop, 'The Role of Mathematics and Physics in Medical Imaging': a hands-on course that follows a medical image from how it is formed, through enhancement, detection and segmentation, and correction beyond image space, to medical image data, image registration, and brain MRI segmentation and quantification, showing how mathematical and physical models underpin modern AI for healthcare.",
+      "The first workshop of the DeepMathAI Workshop Series (December 2026). Prof. Dr. Kijti Rodtes leads a one-day workshop on matrix theory, the language of quantum information, and its role in quantum coding: building codes that keep fragile quantum data safe from errors. The day opens with remarks by Prof. Dr. Rabian Wangkeeree, Principal Investigator of DeepMathAI. Lunch and coffee breaks are provided; seats are limited, so please register in advance.",
     type: "Workshop",
     upcoming: true,
+    registerUrl: "/register/matrix-quantum",
     speakers: [
       {
         name: "Prof. Dr. Kijti Rodtes",
-        session: "Seminar · December 18 · Matrix Theory and Quantum Coding",
+        session: "Workshop 01 Speaker",
         affiliation: "Department of Mathematics, Faculty of Science, Naresuan University",
-        photo: `${MPMI_DIR}/kijti-rodtes.jpg`,
+        photo: `${WS_DIR}/kijti-rodtes.jpg`,
         bio: "",
-      },
-      {
-        name: "Mr. Thitiphat Klinsuwan",
-        session: "Workshop · December 19 - 20 · The Role of Mathematics and Physics in Medical Imaging",
-        affiliation: "Research Assistant, Naresuan University",
-        photo: `${MPMI_DIR}/thitiphat-klinsuwan.jpg`,
-        bio: "Thitiphat Klinsuwan received the B.Sc. degree in Mathematics from Naresuan University, Thailand, and the Erasmus Mundus Joint Master's Degree in Medical Imaging and Applications (MAIA). He is currently a Research Assistant with Naresuan University, where he conducts research in medical image analysis and artificial intelligence for healthcare, including retinal image analysis for ophthalmic disease screening.",
       },
     ],
     program: [
       {
         day: "Friday, December 18",
-        title: "Seminar: Matrix Theory and Quantum Coding",
+        title: "Workshop 01: Matrix Theory and Quantum Coding",
         speaker: "Prof. Dr. Kijti Rodtes",
         items: [
           { time: "11:00–11:30", label: "Registration", minor: true },
-          { time: "11:30–12:00", label: "Opening remarks by Prof. Dr. Rabian Wangkeeree, DeepMathAI Project Leader" },
+          { time: "11:30–12:00", label: "Opening remarks by Prof. Dr. Rabian Wangkeeree, Principal Investigator, DeepMathAI" },
           { time: "12:00–13:00", label: "Lunch", minor: true },
           { time: "13:00–14:30", label: "Matrix Theory and Quantum Coding (Part I)" },
           { time: "14:30–15:00", label: "Coffee break", minor: true },
           { time: "15:00–16:30", label: "Matrix Theory and Quantum Coding (Part II)" },
         ],
       },
+    ],
+    images: [] as string[],
+    posterImage: `${WS_DIR}/poster-matrix-quantum-coding.jpg`,
+  },
+  {
+    id: "act-workshop-medical-imaging-2026",
+    title: "Workshop 02: The Role of Mathematics and Physics in Medical Imaging",
+    date: "December 19 - 20, 2026",
+    location: "Room SC2-112, Department of Mathematics, Faculty of Science, Naresuan University",
+    description:
+      "The second workshop of the DeepMathAI Workshop Series (December 2026). Over two days, Mr. Thitiphat Klinsuwan leads a hands-on workshop that follows a medical image from the physics that forms it to the mathematics that enhances, segments, registers and quantifies it: how medical images are formed, enhancement in image space, detection and segmentation, correction beyond image space, medical image data, image registration, and brain MRI segmentation and quantification. Lunch and coffee breaks are provided; seats are limited, so please register in advance.",
+    type: "Workshop",
+    upcoming: true,
+    registerUrl: "/register/medical-imaging",
+    speakers: [
+      {
+        name: "Mr. Thitiphat Klinsuwan",
+        session: "Workshop 02 Speaker",
+        affiliation: "Research Assistant, Naresuan University",
+        photo: `${WS_DIR}/thitiphat-klinsuwan.jpg`,
+        bio: "Thitiphat Klinsuwan received the B.Sc. degree in Mathematics from Naresuan University, Thailand, and the Erasmus Mundus Joint Master's Degree in Medical Imaging and Applications (MAIA). He is currently a Research Assistant with Naresuan University, where he conducts research in medical image analysis and artificial intelligence for healthcare, including retinal image analysis for ophthalmic disease screening.",
+      },
+    ],
+    program: [
       {
         day: "Saturday, December 19",
-        title: "Workshop: The Role of Mathematics and Physics in Medical Imaging",
+        title: "Day 1",
         speaker: "Mr. Thitiphat Klinsuwan",
         items: [
           { time: "08:30–09:00", label: "Registration", minor: true },
@@ -63,7 +81,7 @@ const activities = [
       },
       {
         day: "Sunday, December 20",
-        title: "Workshop: The Role of Mathematics and Physics in Medical Imaging",
+        title: "Day 2",
         speaker: "Mr. Thitiphat Klinsuwan",
         items: [
           { time: "09:00–10:30", label: "Medical Image Data" },
@@ -77,6 +95,7 @@ const activities = [
       },
     ],
     images: [] as string[],
+    posterImage: `${WS_DIR}/poster-medical-imaging.jpg`,
   },
   {
     id: "act-ai-expo-thailand-2026",
@@ -299,6 +318,9 @@ const activities = [
   },
 ];
 
+// Static class names so Tailwind keeps them: one column per program day.
+const PROGRAM_COLS: Record<number, string> = { 1: "", 2: "md:grid-cols-2", 3: "lg:grid-cols-3" };
+
 function getTypeBadge(type: string) {
   switch (type) {
     case "Workshop": return "bg-blue-500/15 text-blue-400 border-blue-500/30";
@@ -362,7 +384,8 @@ export default function ActivitiesPage() {
               return (
                 <div
                   key={activity.id}
-                  className="bg-white/[0.03] border border-white/[0.06] rounded-2xl overflow-hidden hover:border-blue-500/20 transition-colors"
+                  id={activity.id}
+                  className="scroll-mt-24 bg-white/[0.03] border border-white/[0.06] rounded-2xl overflow-hidden hover:border-blue-500/20 transition-colors"
                 >
                   {/* Activity Content — 2-col when poster exists */}
                   <div className={"posterImage" in activity && activity.posterImage
@@ -416,6 +439,18 @@ export default function ActivitiesPage() {
                             </a>
                           )}
                         </div>
+
+                        {"registerUrl" in activity && activity.registerUrl && activity.upcoming && (
+                          <a
+                            href={activity.registerUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-5 inline-flex w-fit items-center gap-2 rounded-full bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 hover:bg-blue-500 transition-colors"
+                          >
+                            <ClipboardPen size={16} />
+                            Register now
+                          </a>
+                        )}
                     </div>
 
                     {/* Right Column: Poster (only when posterImage exists) */}
@@ -440,9 +475,9 @@ export default function ActivitiesPage() {
                     <div className="border-t border-white/[0.06] p-6 lg:p-8">
                       <h4 className="flex items-center gap-2 text-sm font-semibold uppercase tracking-widest text-blue-400 mb-4">
                         <Users size={14} />
-                        Speakers
+                        {activity.speakers.length > 1 ? "Speakers" : "Speaker"}
                       </h4>
-                      <div className="grid grid-cols-1 md:grid-cols-2 items-start gap-4">
+                      <div className={`grid grid-cols-1 items-start gap-4 ${activity.speakers.length > 1 ? "md:grid-cols-2" : ""}`}>
                         {activity.speakers.map((s) => (
                           <div
                             key={s.name}
@@ -478,7 +513,7 @@ export default function ActivitiesPage() {
                         </span>
                         <ChevronDown size={18} className="transition-transform group-open/program:rotate-180" />
                       </summary>
-                      <div className="grid grid-cols-1 lg:grid-cols-3 gap-4 px-6 pb-6 lg:px-8 lg:pb-8">
+                      <div className={`grid grid-cols-1 gap-4 px-6 pb-6 lg:px-8 lg:pb-8 ${PROGRAM_COLS[activity.program.length] ?? "lg:grid-cols-3"}`}>
                         {activity.program.map((day) => (
                           <div key={day.day} className="rounded-xl bg-white/[0.02] border border-white/[0.06] p-4">
                             <p className="font-bold text-white">{day.day}</p>
