@@ -22,7 +22,7 @@ export interface LiteraturePaper {
   summarySource?: "tldr" | "abstract" | "overview";   // overview: written for this site from the title
 }
 
-export const literatureUpdated = "2026-12-07";
+export const literatureUpdated = "2026-12-14";
 
 export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
  {
@@ -137,6 +137,42 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "source": "S900972176",
   "summary": "Introduces a discrete-time gradient neural network built on error orthogonalization, a new paradigm for tracking the solutions of time-varying linear equations.",
   "summarySource": "overview"
+ },
+ {
+  "doi": "10.1016/j.neucom.2026.135935",
+  "title": "FIZNN: A rate-constrained fuzzy zeroing neural network for RCM-constrained surgical robotics",
+  "authors": [
+   "Jing Guo",
+   "Zhihao Huang",
+   "Kaiyao Luo",
+   "Zonglin Yang"
+  ],
+  "authorCount": 9,
+  "year": 2026,
+  "journal": "Neurocomputing",
+  "quartile": "Q1",
+  "theme": "10",
+  "topic": "11",
+  "added": "2026-12-14",
+  "source": "S45693802"
+ },
+ {
+  "doi": "10.1016/j.neucom.2026.135941",
+  "title": "Fuzzy-adaptive zeroing neural network for time-varying inequality-constrained quaternion-valued quadratic programming with robotic applications",
+  "authors": [
+   "Ying Kong",
+   "Huang Doudou",
+   "Xu Tan",
+   "Chen Peng"
+  ],
+  "authorCount": 4,
+  "year": 2026,
+  "journal": "Neurocomputing",
+  "quartile": "Q1",
+  "theme": "10",
+  "topic": "11",
+  "added": "2026-12-14",
+  "source": "S45693802"
  },
  {
   "doi": "10.1016/j.eswa.2026.134820",
@@ -2543,6 +2579,23 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "summarySource": "tldr"
  },
  {
+  "doi": "10.1016/j.asoc.2026.117019",
+  "title": "Incomplete multi-view classification based on enhanced trustworthy completion",
+  "authors": [
+   "Bin Zhou",
+   "Shuo Yang",
+   "Wang Yanjiang"
+  ],
+  "authorCount": 3,
+  "year": 2026,
+  "journal": "Applied Soft Computing",
+  "quartile": "Q1",
+  "theme": "30",
+  "topic": "32",
+  "added": "2026-12-14",
+  "source": "S140556538"
+ },
+ {
   "doi": "10.1016/j.patcog.2026.114917",
   "title": "Learning to resolve cross-view conflict for reliable multi-view classification",
   "authors": [
@@ -2798,6 +2851,27 @@ export const literaturePapers: LiteraturePaper[] = /* BEGIN DATA */[
   "topic": "33",
   "added": "2026-11-23",
   "source": "S140556538"
+ },
+ {
+  "doi": "10.1016/j.asoc.2026.117058",
+  "title": "Synthetic data generation and tanh–chebyshev random vector functional link networks for biodiesel yield prediction",
+  "authors": [
+   "Ingryd Mayer Krinski",
+   "Vinícius Reisdorfer Leite",
+   "Leandro dos Santos Coelho",
+   "Viviana Cocco Mariani"
+  ],
+  "authorCount": 4,
+  "year": 2026,
+  "journal": "Applied Soft Computing",
+  "quartile": "Q1",
+  "theme": "30",
+  "topic": "33",
+  "added": "2026-12-14",
+  "source": "S140556538",
+  "openAccess": true,
+  "summary": "Machine learning models often exhibit poor generalization when trained on small experimental datasets, a common limitation in engineering and industrial applications.",
+  "summarySource": "abstract"
  },
  {
   "doi": "10.1016/j.asoc.2024.112005",
