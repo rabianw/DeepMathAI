@@ -98,6 +98,18 @@ const activities = [
     posterImage: `${WS_DIR}/poster-medical-imaging.jpg`,
   },
   {
+    id: "act-icnaao-2026",
+    title: "ICNAAO 2026 — The 6th International Conference on Nonlinear Applied Analysis and Optimization",
+    date: "December 14 - 16, 2026",
+    location: "King Mongkut's University of Technology Thonburi (KMUTT), Bangkok, Thailand",
+    description:
+      "The DeepMathAI Research Group took part in the 6th International Conference on Nonlinear Applied Analysis and Optimization (ICNAAO 2026), hosted by King Mongkut's University of Technology Thonburi (KMUTT) in Bangkok. Over three days, the conference brought together researchers in nonlinear analysis, optimization and their applications. For the group, it was a chance to exchange ideas with colleagues from Thailand and abroad and to strengthen DeepMathAI's ties with the international nonlinear analysis and optimization community.",
+    type: "Conference",
+    upcoming: false,
+    link: "https://icnaao2026.github.io/",
+    images: ["/images/conferences/icnaao-2026/group-photo.jpg"],
+  },
+  {
     id: "act-ai-expo-thailand-2026",
     title: "AI Expo Thailand 2026 — มหกรรมรวมพลคน AI",
     date: "November 5 - 8, 2026",
