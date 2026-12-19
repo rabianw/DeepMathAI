@@ -41,7 +41,7 @@ const activities = [
         ],
       },
     ],
-    images: [] as string[],
+    images: [`${WS_DIR}/workshop01-group-photo-1.jpg`, `${WS_DIR}/workshop01-group-photo-2.jpg`],
     posterImage: `${WS_DIR}/poster-matrix-quantum-coding.jpg`,
   },
   {
