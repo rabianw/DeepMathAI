@@ -13,9 +13,9 @@ const activities = [
     date: "December 18, 2026",
     location: "Room SC2-112, Department of Mathematics, Faculty of Science, Naresuan University",
     description:
-      "The first workshop of the DeepMathAI Workshop Series (December 2026). Prof. Dr. Kijti Rodtes leads a one-day workshop on matrix theory, the language of quantum information, and its role in quantum coding: building codes that keep fragile quantum data safe from errors. The day opens with remarks by Prof. Dr. Rabian Wangkeeree, Principal Investigator of DeepMathAI. Lunch and coffee breaks are provided; seats are limited, so please register in advance.",
+      "The first workshop of the DeepMathAI Workshop Series (December 2026). Prof. Dr. Kijti Rodtes led a one-day workshop on matrix theory, the language of quantum information, and its role in quantum coding: building codes that keep fragile quantum data safe from errors. The day opened with remarks by Prof. Dr. Rabian Wangkeeree, Principal Investigator of DeepMathAI.",
     type: "Workshop",
-    upcoming: true,
+    upcoming: false,
     registerUrl: "/register/matrix-quantum",
     speakers: [
       {
