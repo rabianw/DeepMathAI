@@ -41,7 +41,12 @@ const activities = [
         ],
       },
     ],
-    images: [getImageUrl(`${WS_DIR}/workshop01-group-photo-1.jpg`), getImageUrl(`${WS_DIR}/workshop01-group-photo-2.jpg`)],
+    images: [
+      getImageUrl(`${WS_DIR}/workshop01-session-1.jpg`),
+      getImageUrl(`${WS_DIR}/workshop01-session-2.jpg`),
+      getImageUrl(`${WS_DIR}/workshop01-group-photo-1.jpg`),
+      getImageUrl(`${WS_DIR}/workshop01-group-photo-2.jpg`),
+    ],
     posterImage: getImageUrl(`${WS_DIR}/poster-matrix-quantum-coding.jpg`),
   },
   {
