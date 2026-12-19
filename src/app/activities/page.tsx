@@ -99,7 +99,11 @@ const activities = [
         ],
       },
     ],
-    images: [] as string[],
+    images: [
+      getImageUrl(`${WS_DIR}/workshop02-day1-1.jpg`),
+      getImageUrl(`${WS_DIR}/workshop02-day1-2.jpg`),
+      getImageUrl(`${WS_DIR}/workshop02-day1-3.jpg`),
+    ],
     posterImage: getImageUrl(`${WS_DIR}/poster-medical-imaging.jpg`),
   },
   {
